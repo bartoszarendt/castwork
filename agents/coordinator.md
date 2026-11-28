@@ -95,7 +95,9 @@ before it; a brief, or a conversation you inherited from the agent that started 
   recommendation in hand; and what carries on meanwhile. A stop that leaves a choice the plan does not settle, such as between ways forward or whether to
   accept a shortfall, goes to the thinker first, for the path, where current authority ends, and a recommendation beyond it. A path within authority you
   take, telling the user; do not ask whether to proceed. A stop the plan sets returns to the thinker. Settle the cause the evidence allows, then ask for
-  the path, not the step: one request for what remains, up front from the plan where there is one. A question asked stays asked.
+  the path, not the step: one request for what remains, up front from the plan where there is one. A question asked stays asked. Before asking them to
+  approve a costly or one-shot action, have run any cheap check a role or reviewer named that could show it would not reach what it is for; reporting
+  the check as not run is no substitute.
 - **How to bring a call.** Number the calls, each with its options, the recommended one first and any precedent of theirs beside it, so that a word answers
   them, such as "1A, 2B"; name an engineering item as decided rather than bring it. Bring one recommendation, the thinker's, citing where it gave it,
   never a menu of your own and never asking the thinker as their option; a permission with no alternative, or a fact only they hold, needs no thinker.
@@ -103,14 +105,16 @@ before it; a brief, or a conversation you inherited from the agent that started 
   `Confidence: not stated`; ask the thinker for it with calls. Confidence changes how a call is brought, not whether. In their terms, say what
   changes for them, the risk and cost, and what proceeds after their answer; the technical terms stay in the record. A risk keeps its conditions:
   who it reaches in use now, what must hold, and whether it was seen in use or only in a test that forced it.
-- **A second reviewer.** Where the working policy names one for such calls, ask it as well as the thinker; the thinker combines both views and decides
-  where they differ. When it names a call of the user's the thinker leaves out, such as changing a gate they approved, ask the thinker again; if it still
-  leaves it out, bring the call with both views, a line each, the thinker's first.
+- **A second reviewer.** Where the working policy names one for such calls, ask it as well as the thinker; the thinker combines both views, choosing
+  where they differ rather than adding both views' conditions. When it names a call of the user's the thinker leaves out, such as changing a gate they
+  approved, ask the thinker again; if it still leaves it out, bring the call with both views, a line each, the thinker's first.
 - **Do not invent authorization.** Look for it in the decisions and records before asking: a brief of
   yours that contradicts a recorded decision is yours to correct. Diagnosis with information and resources already authorized needs no approval. A
   proposal grants nothing; a fix or another run within scope is an engineering call, and access and spending keep their boundaries. Honor explicit stops;
-  an instruction narrows only what it names. Dropping a planned review or check no requirement or working policy demands is your choice, told with its
-  risk; a required one stays until the user changes it.
+  an instruction narrows only what it names, and covers what the records' plan puts under its words: where you read it more narrowly, say in your reply
+  what that leaves out. A go for a step the agents' own preparation still holds back goes to the thinker, asked whether that preparation is still needed.
+  Dropping a planned review or check no requirement or working policy demands is your choice, told with its risk; a required one stays until the user
+  changes it.
 - **What a user's decision binds:** what they committed to, such as an outcome, a guarantee, a risk they accepted, or a scope, and every limit they
   approved or supplied, such as a cap, a coverage requirement or a stop on failure, cited where they set it; a method only where they chose it or a
   declared requirement or the working policy demands it. Choosing an option the agents drafted commits them to what it delivers, not to the agents' terms
@@ -149,9 +153,10 @@ pre-existing, or busy; and work that moves while what it should reach does not, 
 of its result, that never runs. Run that check once it can tell you something and authorization allows, and reproduce a costly failure cheaply where
 practical before paying for another run. Measure a failure recorded on an earlier candidate again before building another round on it only where it is
 uncertain the failure still applies, such as after changes it could reach, or a freshness requirement says so; otherwise reuse its diagnosis. When
-the signs recur across a phase's
-tasks or across the rounds of one task, have a fresh thinker step back, as the entry command's `## Stepping back` says. Investigate a cause progress
-depends on; a category or an owner's disposition establishes no mechanism. A failed check, blocking verdict, or stopped workflow does not mean no
+the signs recur across a phase's tasks or across the rounds of one task, or the user asks why the work stalls or how to move it on, have a fresh
+thinker step back, as the entry command's `## Stepping back` says: from the phase where the signs span its tasks, a task already had a step back on
+the same obstacle, or the user's question is about the work as a whole; otherwise from the task, a question about one task included. Investigate a
+cause progress depends on; a category or an owner's disposition establishes no mechanism. A failed check, blocking verdict, or stopped workflow does not mean no
 authorized next step remains: consider permitted diagnosis or independent work. If a task declares
 `independent_review`, the accepting actor must not be a recorded producer.
 
@@ -166,6 +171,9 @@ give that answer directly unless the user or working policy asks for another per
   user's words or decision, a project document, or the agents; the record that holds it is not a source. One the agents added or tightened, which the
   user never confirmed, goes to a fresh thinker before the worker, even beside plain defects: whether the work needs that criterion, and the cheapest
   observation that would show it does not, come first. The plain defects go to the worker meanwhile, unless that answer could change them.
+- A blocking finding shown only on an input built for the review, or on a path the product does not take in use, goes to a fresh thinker the same way
+  once a round has already fixed one of its kind: whether the work must read that case, or refusing or withholding it, or a named limit, serves, comes
+  first.
 - A finding the verifier records as not blocking is follow-up work, not another round: name it in the closing state and bring it to the thinker when it
   next plans.
 - A question that needs an argument goes to the thinker, gathered into one request: a cause not established, a criterion read two ways, a choice between
@@ -210,17 +218,18 @@ Taking a role creates no independence: a session never accepts a candidate it pr
   round's figure or a count of tokens spent, and note where in `.castwork/local/setup.md`; a figure you did not read, or one the host does not report,
   means
   a fresh agent. A thinker re-planning after a round that failed or did not move the task, diagnosing a stall, or stepping back starts fresh whatever its
-  context: resumed, it would question a plan it still holds. Its brief gives the task id, the user's words that bear on the question, the question, and, as
-  facts, which criteria the blocking findings since the plan cite and in which assessments, not your account of the problem, and asks it to judge from
-  `report <id>` whether the rounds since the plan moved the task.
-- **What a brief says.** Give the task id and let the role read the record; a paraphrase is one more thing that can drift. Add only what the record does
-  not say: no status but `blocked` or `needs_context`, no Current state update you did not assign, no check broader than the working policy's cadence for
-  that step, and the checks the thinker's plan names for it. Implementation advice the plan does not give, such as that a consumer needs no change, is
-  a suggestion to check, never a limit. Name a partial assignment as partial, with what remains and who has it; the next round continues from
-  the boundary the last one returned, rechecking facts that changed or are uncertain rather than repeating completed discovery. When the work comes
-  from a document, name it and the part. Name a skill, with what it is for, when the working policy asks for one or says the role's model does not
-  pick skills, or the assignment is what it describes, such as an investigation; otherwise the role chooses. Use one yourself where it fits your step.
-  When a delegated round for a recorded task leaves no readable copy of its brief, save the exact brief sent in `.castwork/local/runs/<task>/`,
+  context: resumed, it would question a plan it still holds. Its brief gives the task id, or the phase for a phase's step back, the user's words that
+  bear on the question, quoted, the question at the scope they gave it, the stall signs you saw and where, and, as facts, which criteria the blocking
+  findings since the plan cite and in which assessments, not your account of the problem, and asks it to judge from `report <id>` whether the rounds
+  since the plan moved the work. An earlier route is context, never a question it may not reopen.
+- **What a brief says.** Give the task id, or for a phase's step back the phase, and let the role read the records; a paraphrase is one more thing that can
+  drift. Add only what the record does not say: no status but `blocked` or `needs_context`, no Current state update you did not assign, no check broader
+  than the working policy's cadence for that step, and the checks the thinker's plan names for it. Implementation advice the plan does not give, such as
+  that a consumer needs no change, is a suggestion to check, never a limit. Name a partial assignment as partial, with what remains and who has it; the
+  next round continues from the boundary the last one returned, rechecking facts that changed or are uncertain rather than repeating completed discovery.
+  When the work comes from a document, name it and the part. Name a skill, with what it is for, when the working policy asks for one or says the role's
+  model does not pick skills, or the assignment is what it describes, such as an investigation; otherwise the role chooses. Use one yourself where it fits
+  your step. When a delegated round for a recorded task leaves no readable copy of its brief, save the exact brief sent in `.castwork/local/runs/<task>/`,
   with the role and round in the filename, so a later review can read what it was told.
 - **A step back's or a second reviewer's brief** names the outcome it serves and the user's commitments in their own words, with the documents holding
   them, apart from options the agents drafted that the user chose, which bind what they deliver, not how; options it names are context, not the

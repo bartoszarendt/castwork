@@ -331,7 +331,7 @@ for (const host of HOSTS) {
       all(content, [
         "Diagnosis with information and resources already authorized needs no approval.",
         "A proposal grants nothing; a fix or another run within scope is an engineering call, and access and spending keep their boundaries.",
-        'Honor explicit stops; an instruction narrows only what it names.',
+        "Honor explicit stops; an instruction narrows only what it names, and covers what the records' plan puts under its words: where you read it more narrowly, say in your reply what that leaves out.",
         "So is a question you can answer by pointing at something written, such as a record, a decision, the working policy, the thinker's plan, or lint output, or settle with a quick read-only look; give that answer directly unless the user or working policy asks for another perspective.",
         "A plain defect goes back to the worker.",
         "Before routing a blocking finding on a consequential criterion, one that shapes the design or its cost, name where that criterion came from: the user's words or decision, a project document, or the agents; the record that holds it is not a source. One the agents added or tightened, which the user never confirmed, goes to a fresh thinker before the worker, even beside plain defects: whether the work needs that criterion, and the cheapest observation that would show it does not, come first. The plain defects go to the worker meanwhile, unless that answer could change them.",
@@ -428,7 +428,7 @@ for (const host of HOSTS) {
         'spending or access beyond what is agreed; what only they know or hold; and whatever the working policy reserves.',
         "Everything else is engineering: the approach, a compatibility correction, a fix to an instrument or a test, another round within the work's scope, how to read a condition.",
         'The thinker decides what needs an argument; carry out its decision and tell the user what was decided.',
-        "**A second reviewer.** Where the working policy names one for such calls, ask it as well as the thinker; the thinker combines both views and decides where they differ.",
+        "**A second reviewer.** Where the working policy names one for such calls, ask it as well as the thinker; the thinker combines both views, choosing where they differ rather than adding both views' conditions.",
         'An instruction on how the user wants to be consulted outlives the session only once written down: propose it for `## Working policy`, in their words, in the reply where they give it, and carry on under it meanwhile, for this session only until they approve.',
       ], 'coordinator');
       assert.doesNotMatch(content, phrase('Ask the user when the work goes beyond what they asked for'), 'the user is asked for their calls, not for anything not named');
@@ -822,7 +822,7 @@ for (const host of HOSTS) {
       'A finding blocks, as `needs_revision` or `reject`, only where it fails an acceptance criterion, a declared requirement, or what the user committed to, such as safety or data integrity; record any other as not blocking, beside an `accept` when nothing else blocks, as a proposal for follow-up work.',
     ], 'verifier');
     all(role(host, 'coordinator'), [
-      "When the signs recur across a phase's tasks or across the rounds of one task, have a fresh thinker step back, as the entry command's `## Stepping back` says.",
+      "When the signs recur across a phase's tasks or across the rounds of one task, or the user asks why the work stalls or how to move it on, have a fresh thinker step back, as the entry command's `## Stepping back` says: from the phase where the signs span its tasks, a task already had a step back on the same obstacle, or the user's question is about the work as a whole; otherwise from the task, a question about one task included.",
       "So is a question you can answer by pointing at something written, such as a record, a decision, the working policy, the thinker's plan, or lint output, or settle with a quick read-only look; give that answer directly unless the user or working policy asks for another perspective.",
       "A plain defect goes back to the worker.",
       "Before routing a blocking finding on a consequential criterion, one that shapes the design or its cost, name where that criterion came from: the user's words or decision, a project document, or the agents; the record that holds it is not a source. One the agents added or tightened, which the user never confirmed, goes to a fresh thinker before the worker, even beside plain defects: whether the work needs that criterion, and the cheapest observation that would show it does not, come first. The plain defects go to the worker meanwhile, unless that answer could change them.",
@@ -832,10 +832,10 @@ for (const host of HOSTS) {
     ], 'coordinator');
     all(entry(host), [
       '## Stepping back',
-      "When they recur across a phase's tasks or across the rounds of one task, or the work goes to its proof rather than its result, such as rounds on an instrument, harness, fixture or permission packet while the result it checks stays the same, many lines in `.castwork/` against few elsewhere in `report`'s Changes, or the user's decisions keep arriving on one gate, ask the thinker to step back from the phase or task rather than to diagnose its next blocker.",
+      "When they recur across a phase's tasks or across the rounds of one task, or the work goes to its proof rather than its result, such as rounds on an instrument, harness, fixture or permission packet while the result it checks stays the same, many lines in `.castwork/` against few elsewhere in `report`'s Changes, or the user's decisions keep arriving on one gate, ask the thinker to step back rather than to diagnose the next blocker:",
       "Ask the question as the user would: what is this phase or task for, what stands between here and a result someone can use, and what is the simplest credible route there, giving it the outcome and the user's commitments; options named are context, not limits.",
       'Where the host lists levels, it runs at `complex`. Start a fresh thinker for it, never one that planned the phase or its last re-plan, which questions that plan least.',
-      "Its answer is one recommended route, applied in the records it changes. Take what stays within authority: apply what the thinker could not, and launch the route's first assignment next, not another round of what it replaces. Bring the user's calls it names together, in one request, with its recommendations and, where it closes with one, its open question about what the work lets someone do now and what they want next. Where it finds the outcome settled and its route within authority, take it and say so; nothing waits on the user.",
+      "Its answer is one recommended route, applied in the records it changes. Take what stays within authority: apply what the thinker could not, and launch the route's first assignment next, not another round of what it replaces; a phase's route sets which tasks run next until the work departs from it. Bring the user's calls it names together, in one request, with its recommendations and, where it closes with one, its open question about what the work lets someone do now and what they want next. Where it finds the outcome settled and its route within authority, take it and say so; nothing waits on the user.",
       "and its `Changes` line shows how many lines went into `.castwork/` against everything else.",
       'a thinker diagnosing a difficult stall, or stepping back from a phase or task, is worth `complex`.',
     ], 'entry');
@@ -1138,8 +1138,8 @@ for (const host of HOSTS) {
     all(coordinator, [
       "Before routing a blocking finding on a consequential criterion, one that shapes the design or its cost, name where that criterion came from: the user's words or decision, a project document, or the agents; the record that holds it is not a source. One the agents added or tightened, which the user never confirmed, goes to a fresh thinker before the worker, even beside plain defects: whether the work needs that criterion, and the cheapest observation that would show it does not, come first. The plain defects go to the worker meanwhile, unless that answer could change them.",
       'A thinker re-planning after a round that failed or did not move the task, diagnosing a stall, or stepping back starts fresh whatever its context: resumed, it would question a plan it still holds.',
-      "Its brief gives the task id, the user's words that bear on the question, the question, and, as facts, which criteria the blocking findings since the plan cite and in which assessments, not your account of the problem, and asks it to judge from `report <id>` whether the rounds since the plan moved the task.",
-      "**What a brief says.** Give the task id and let the role read the record; a paraphrase is one more thing that can drift.",
+      "Its brief gives the task id, or the phase for a phase's step back, the user's words that bear on the question, quoted, the question at the scope they gave it, the stall signs you saw and where, and, as facts, which criteria the blocking findings since the plan cite and in which assessments, not your account of the problem, and asks it to judge from `report <id>` whether the rounds since the plan moved the work.",
+      "**What a brief says.** Give the task id, or for a phase's step back the phase, and let the role read the records; a paraphrase is one more thing that can drift.",
       "When a delegated round for a recorded task leaves no readable copy of its brief, save the exact brief sent in `.castwork/local/runs/<task>/`, with the role and round in the filename, so a later review can read what it was told.",
       'A risk keeps its conditions: who it reaches in use now, what must hold, and whether it was seen in use or only in a test that forced it.',
       "if it still leaves it out, bring the call with both views, a line each, the thinker's first.",
@@ -1324,6 +1324,35 @@ for (const host of HOSTS) {
     // The narrowing was the problem, not alternatives: a comparison brief stays legitimate, and a project need not have phases.
     assert.doesNotMatch(role(host, 'coordinator'), phrase('never options to choose between'));
     assert.doesNotMatch(thinker, phrase("read the phase's plan and gate"));
+  });
+}
+
+for (const host of HOSTS) {
+  test(`${host} a stall the user asks about or one across tasks gets a phase step back, a built input is closed by refusal, and synthesis chooses`, () => {
+    // Field case (two projects, 2026-11-21..27): about nineteen step backs, each scoped to one task by its brief; the user's "review of
+    // the plan ... to help it move forward" became a review of one task; a parser took 84 rounds on inputs the reviews built; a
+    // synthesis added a second reviewer's conditions to its own; a rehearsal the user had dropped was recommended again; a cheap
+    // coverage screen named four times was disclosed as not run rather than run before the live approval.
+    all(entry(host), [
+      'from the phase where the signs span its tasks, a task already had a step back on the same obstacle, or the user asks why the work as a whole stalls or how to move it on; otherwise from the task, a question the user asks about one task included.',
+      'Where the user asked, their request, quoted whole, is the question, at the scope they gave it and never narrower.',
+    ], 'entry');
+    all(role(host, 'coordinator'), [
+      'An earlier route is context, never a question it may not reopen.',
+      'A blocking finding shown only on an input built for the review, or on a path the product does not take in use, goes to a fresh thinker the same way once a round has already fixed one of its kind: whether the work must read that case, or refusing or withholding it, or a named limit, serves, comes first.',
+      'Before asking them to approve a costly or one-shot action, have run any cheap check a role or reviewer named that could show it would not reach what it is for; reporting the check as not run is no substitute.',
+      "A go for a step the agents' own preparation still holds back goes to the thinker, asked whether that preparation is still needed.",
+    ], 'coordinator');
+    all(role(host, 'thinker'), [
+      'Over input from outside the project, such as fetched pages or files, it names the representative inputs the work must read correctly, such as a retained corpus, and has it refuse what it cannot read with confidence: a case a review builds that it reads wrongly is closed by refusing that case, unless those inputs, a criterion or the product\'s documented contract need it read. Refusing what the user committed to having read narrows it: that is a limit to record and their call.',
+      "Name the few obligations that cost the most, the process around the work among them, such as an approval's form, a rehearsal, review rounds or repeated long checks, each with where it comes from:",
+      'From a phase, read every open record in it and name what each waits on, and whether it needs that result or only follows an order the agents chose; any step no task owns, such as a branch several tasks must join; calls the rest will need that the user has not been asked; and work that can start now: your route sets which tasks run next.',
+      'Choose between the views rather than adding their conditions: keep a precondition either adds only where the route without it would risk what the user committed to, and name what you dropped.',
+      "Weigh it against what a failure of the live action would cost and what the project's procedure already controls; recommend one the user declined only where a failure on the target has shown the need.",
+    ], 'thinker');
+    all(role(host, 'verifier'), [
+      'A finding on an input you built says so, and whether the work reads it wrongly or refuses it.',
+    ], 'verifier');
   });
 }
 

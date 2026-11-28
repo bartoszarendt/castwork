@@ -34,15 +34,83 @@
 - The coordinator sets an explicit timeout on every shell call whose tool takes
   one, a few minutes for a read, because a command that never returns blocks
   every role's return.
-- The word limits change to 5193 for the coordinator, 2398 for the worker and
-  2402 for the verifier, the measured length of these rules. They come from two
-  field cases. In the first, a coordinator sat idle for 2 h 24 min after a
-  detached lane had finished. Its own brief had left collection to "a later
-  verifier", and the lane had only been rerun because its first run lacked an
-  environment variable that a long setup note recorded further down than the
-  role read. In the second, a coordinator's shell call with no timeout blocked
-  its session for 9 h 35 min while a finished role waited. Whether agents now
-  follow these rules is shown only by later sessions.
+- A step back covers the phase, not only the task at hand, when the stall's
+  signs span the phase's tasks, when a task has already had a step back on the
+  same obstacle, or when the user asks why the work as a whole stalls or how to
+  move it on. A question the user asks about one task keeps that task's scope
+  unless one of the other signs calls for the phase. A request the user made is
+  the thinker's question, quoted whole, at the scope they gave it and never
+  narrower. The user's question about a stall starts a step back on its own,
+  even before any sign has recurred. The coordinator role states the same, and a phase's step-back
+  brief names the phase rather than a task id. The brief adds the stall signs the
+  coordinator saw and where, and never tells the thinker not to revisit an
+  earlier route.
+  Stepping back from a phase, the thinker reads every open record in it and
+  names:
+  - what each task waits on, and whether it needs that result or only follows
+    an order the agents chose;
+  - any step no task owns, such as a branch several tasks must join;
+  - the user's calls the rest of the work will need that nobody has asked;
+  - work that can start now.
+
+  Its route then sets which tasks run next, and the coordinator follows that
+  order until the work departs from it. Among the costliest obligations it
+  weighs, the thinker now counts the process around the work: the form an
+  approval takes, rehearsals, review rounds and repeated long checks.
+- Work that reads input from outside the project, such as fetched pages or
+  files, is accepted on a named set of representative inputs it must read
+  correctly. Anything it cannot read with confidence it refuses. When a review
+  builds a case the work reads wrongly, that case is closed by refusing it,
+  unless the representative inputs, a criterion or the product's documented
+  contract need it read. Refusing an input the user committed to having read
+  narrows that commitment: it is recorded as a limit and brought to the user as
+  their call. The verifier says
+  when a finding comes from an input it built, and whether the work reads that
+  input wrongly or refuses it. Once a round has fixed one such finding, the
+  next finding of that kind, or one on a path the product does not take in use,
+  goes to the thinker first: whether the work must handle the case, or whether
+  refusing it or a named limit is enough.
+- When the thinker combines its own view with a second reviewer's, it chooses
+  between them instead of adding both sets of conditions. A precondition stays
+  only where the route without it would risk what the user committed to, and
+  the thinker names what it dropped.
+- A rehearsal before a capped or one-shot live action is weighed against what a
+  failure of that action would cost and what the project's procedure already
+  controls. A rehearsal the user declined is recommended again only after a
+  failure on the target has shown it is needed. When the user gives the go for
+  a step that the agents' own preparation still holds back, the coordinator
+  asks the thinker whether that preparation is still needed.
+- Before the coordinator asks the user to approve a costly or one-shot action,
+  it runs any cheap check a role or reviewer named that could show the action
+  would not achieve its purpose. Reporting the check as not run is no
+  substitute.
+- A user's instruction covers what the records' plan puts under its words.
+  Where the coordinator reads it more narrowly, it says in its reply what that
+  leaves out.
+- The word limits change to 5443 for the coordinator, 4956 for the thinker,
+  2398 for the worker, 2421 for the verifier and 4144 for the entry command,
+  the measured length of these rules. The worker figure and the first
+  coordinator and verifier raises come from two field cases. In the first, a
+  coordinator sat idle for 2 h 24 min after a detached lane had finished. Its
+  own brief had left collection to "a later verifier", and the lane had only
+  been rerun because its first run lacked an environment variable that a long
+  setup note recorded further down than the role read. In the second, a
+  coordinator's shell call with no timeout blocked its session for 9 h 35 min
+  while a finished role waited.
+
+  The rest come from two projects that ran for a week without reaching their
+  phase goal, each moving quickly once someone outside asked about the whole
+  phase:
+  - About nineteen step backs were each scoped to one task by their briefs.
+  - A parser took 84 rounds on inputs the reviews themselves built.
+  - A demo reset grew into about 26 rehearsal VM boots after the user had
+    dropped the rehearsal.
+  - A cheap coverage screen was named four times and disclosed as not run
+    instead of being run before a live approval.
+  - One task, ready for a day, never started because an instruction was read
+    more narrowly than the plan.
+
+  Whether agents now follow these rules is shown only by later sessions.
 
 ## 0.9.19
 

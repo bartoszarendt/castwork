@@ -153,17 +153,23 @@ across a phase's tasks or across the rounds of one task, or the work goes to
 its proof rather than its result, such as rounds on an instrument, harness,
 fixture or permission packet while the result it checks stays the same, many
 lines in `.castwork/` against few elsewhere in `report`'s Changes, or the
-user's decisions keep arriving on one gate, ask the thinker to step back from
-the phase or task rather than to diagnose its next blocker. Ask the question as
-the user would: what is this phase or task for, what stands between here and a
-result someone can use, and what is the simplest credible route there, giving
-it the outcome and the user's commitments; options named are context, not limits.
+user's decisions keep arriving on one gate, ask the thinker to step back
+rather than to diagnose the next blocker: from the phase where the signs span
+its tasks, a task already had a step back on the same obstacle, or the user
+asks why the work as a whole stalls or how to move it on; otherwise from the
+task, a question the user asks about one task included. Ask the
+question as the user would: what is this phase or task for, what stands between
+here and a result someone can use, and what is the simplest credible route
+there, giving it the outcome and the user's commitments; options named are
+context, not limits. Where the user asked, their request, quoted whole, is the
+question, at the scope they gave it and never narrower.
 Where the host lists levels, it runs at `complex`. Start a fresh thinker for
 it, never one that planned the phase or its last re-plan, which questions that
 plan least. Its answer is one recommended route, applied in the records it
 changes. Take what stays within authority: apply what the thinker could not,
 and launch the route's first assignment next, not another round of what it
-replaces. Bring the user's calls it names together, in one request, with its
+replaces; a phase's route sets which tasks run next until the work departs from
+it. Bring the user's calls it names together, in one request, with its
 recommendations and, where it closes with one, its open question about what
 the work lets someone do now and what they want next. Where it finds the outcome settled and its route within authority,
 take it and say so; nothing waits on the user.
