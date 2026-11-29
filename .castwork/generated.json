@@ -1,7 +1,7 @@
 {
   "layout_version": 4,
   "version": "0.9.19",
-  "source_digest": "sha256:b64299b7d649ed25bef6315ebea09ed6d7e2c8798257d0aacf33125f88507cc8",
+  "source_digest": "sha256:b3fc2b900c473dbf3aa2e284a468dd5369f25e5803ea7506bcade73b6c9463a4",
   "files": {
     ".codex/agents/thinker.toml": "sha256:2d84ccdb8a629907fd08c4bb3b4b426ab9c4560e3e7fdf536c767e1338583cb7",
     ".codex/agents/verifier.toml": "sha256:d366dd211aadce0ad2d95fb39dde18804a6044090666f7a9c5d4add5af0a925b",

@@ -87,8 +87,28 @@
 - A user's instruction covers what the records' plan puts under its words.
   Where the coordinator reads it more narrowly, it says in its reply what that
   leaves out.
-- The word limits change to 5443 for the coordinator, 4956 for the thinker,
-  2398 for the worker, 2421 for the verifier and 4144 for the entry command,
+- Before output that can hold credentials, such as a container's environment,
+  reaches the session, the coordinator selects only the non-secret fields the
+  step needs. Where the question is whether a credential is set, it reports only
+  that it is, because a value printed in a session is exposed.
+- Before closing a record, the coordinator does what the user asked in this
+  session to happen first, such as a review, on records opened since as well,
+  and names the review that covered the candidate.
+- The coordinator reports a role's model as the host reports that run, and
+  otherwise from the role file as it stood when the role started, named as
+  configured. Where the report, the file and its loaded list differ, it traces
+  why. An `update` since the session began, such as for
+  `.castwork/local/castwork.json`, explains a stale list and calls for no rerun
+  unless the user asks. A run that differs from the file or route it started
+  with is a finding where it bears on the work.
+- The entry command, `docs/host-adapters.md` and `docs/pi-setup.md` now say
+  that Pi's `pi-subagents`, like Claude Code, reads a role file again for each
+  role it starts natively, while the running coordinator keeps the routes and
+  level list it loaded until a new session. `update`'s closing messages say the
+  same, instead of saying that running sessions keep their model settings or
+  that every later role uses the new ones.
+- The word limits change to 5598 for the coordinator, 4956 for the thinker,
+  2398 for the worker, 2421 for the verifier and 4168 for the entry command,
   the measured length of these rules. The worker figure and the first
   coordinator and verifier raises come from two field cases. In the first, a
   coordinator sat idle for 2 h 24 min after a detached lane had finished. Its
@@ -109,6 +129,14 @@
     instead of being run before a live approval.
   - One task, ready for a day, never started because an instruction was read
     more narrowly than the plan.
+
+  The last coordinator and entry command raises come from three more cases. A
+  coordinator printed a held database password while inspecting a container.
+  Two correction records closed without the review the user had asked for
+  before every close in that session. In the third, the user changed one
+  machine's models mid-session: roles ran on the new models while the
+  coordinator's loaded list still named the old ones, so it offered reruns
+  "at the intended model" and a later review called the change drift.
 
   Whether agents now follow these rules is shown only by later sessions.
 

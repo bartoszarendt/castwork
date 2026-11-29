@@ -605,8 +605,11 @@ is set to where it ran, in this order:
 
 `validate` checks the toolkit's source and generated output, and `doctor` and
 `update --check` say whether the files on disk are current; none of them shows
-what a running session loaded, since a host reads these files only when a
-session starts. Only steps 3 and 4 show what ran; a new session started after
+what a running session loaded. A host reads these files when a session starts.
+Claude Code and Pi's `pi-subagents` read a role file again for each role they
+start natively, so its next native role can run on a model the coordinator's
+own list no longer shows; routes and their launch settings stay as the session
+loaded them. Only steps 3 and 4 show what ran; a new session started after
 `update` is one way to observe them.
 
 ## Adding a host

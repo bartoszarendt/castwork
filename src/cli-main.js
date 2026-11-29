@@ -273,14 +273,17 @@ const LEAVE_LOCAL = `Leave out of that commit the files marked above as carrying
 const CONFLICT_FIRST = 'Commit nothing yet: run update --shared first, as above.';
 
 /** Said after an update that changed only this machine's models or routes, which are never committed. */
-const LOCAL_ONLY = "Only this machine's models and routes changed, so there is nothing to commit. Start a new host session to use them.";
+const LOCAL_ONLY = "Only this machine's models and routes changed, so there is nothing to commit. A role Claude Code or Pi starts " +
+  "natively reads its rewritten role file; the routes and level list a running coordinator loaded stay as they were until a " +
+  "new host session.";
 
 /** Said after every update that changed something, because nothing else will. */
 const HANDOFF = [
   'Review the files listed above and commit them together, with whatever caused them (an',
   `${CONFIG_FILE} edit, or a package or lockfile upgrade), apart from task work.`,
-  'Running host sessions keep the instructions and model settings they started with:',
-  'start a new session, then run the entry command again where the host has one (/castwork, or $castwork in Codex).',
+  'Running host sessions keep the instructions, routes and level lists they started with; only a',
+  'role Claude Code or Pi starts natively reads its rewritten role file. Start a new session, then',
+  'run the entry command again where the host has one (/castwork, or $castwork in Codex).',
 ].join('\n');
 
 /**

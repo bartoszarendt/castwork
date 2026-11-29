@@ -244,7 +244,8 @@ for (const host of HOSTS) {
       "**Record a decision where it will be found again:** one that outlives the task in a decision record (`npx --no castwork decision new`), cited by the records it governs; one that settles only this task's next step under its `## Blockers and decisions`.",
       "Do not just retry, a `needs_context` included.",
       'A plain defect goes back to the worker.',
-      "Report a role's model, effort, or variant from the generated agent file you started. ## While roles run A running role is no reason to end your turn.",
+      "Report a role's model, effort, or variant as the host reports that run; without a report, from the generated agent file as it stood when you started the role, named as configured.",
+      "Where the report, that file or the list you loaded differ, trace it: an `update` since this session began, such as for this machine's `.castwork/local/castwork.json`, explains a stale list and calls for no rerun unless the user asks; a run that differs from the file or route it was started with is a finding where it bears on the work. ## While roles run A running role is no reason to end your turn.",
       'which role or shape, its level where the host lists levels, the host a routed role goes to, and why now',
       "Uncommitted records and ignored files, such as `.env`, `.castwork/local/setup.md` and an installed CLI, do not pass between checkouts: the brief names the checkout whose task record is the one written, where the candidate is, and what that checkout lacks: required environment variables and their source, never values, setup facts searched for in `.castwork/local/setup.md`, and the CLI launcher; a copy of the record elsewhere points to that one rather than advancing on its own.",
       "**Fresh or resumed.** Start each round fresh, without inherited conversation, given the task id.",
@@ -511,6 +512,7 @@ for (const host of HOSTS) {
       "**Levels and models.** Where the host lists levels for a role, start the one the work calls for, as the entry command's `## Levels` says; choose no model otherwise.",
       'count on them only in a new session',
       'Claude Code reloads role files in an existing `.claude/agents/` for the next role it starts',
+      "and Pi's `pi-subagents` reads `.pi/agents/` at each native role launch; this session's own instructions stay as they were, its routes and its list of levels and models included, until a new session.",
       'Add only what the record does not say: no status but `blocked` or `needs_context`, no Current state update you did not assign, no check broader than the working policy\'s cadence for that step, and the checks the thinker\'s plan names for it.',
       'Never hand-edit a generated file',
       'Do not infer your own model from `role_settings`',
@@ -763,6 +765,8 @@ for (const host of HOSTS) {
       "Where its result is needed, start a collecting role whose limit covers its expected end, so its return wakes you, or stay in the turn checking its exit marker in short, timed waits; one ending without a marker or past its estimate, check and resolve or report.",
       "Where only the user can unblock the next step, say what is still running, when it should end and who collects it.",
       "Set an explicit timeout on every shell call whose tool takes one, a few minutes for a read: one that never returns blocks every role's return.",
+      "Before output that can hold credentials, such as a container's environment, reaches the session, select only the non-secret fields the step needs, and where the question is whether a credential is set, report only that it is: a value printed in a session is exposed.",
+      'Before a close, do what the user asked in this session to happen first, on records opened since as well, naming the review that covered the candidate where they asked for one.',
       "take a case's status in JUnit, JSON or similar from a parser for that format, or leave it unverified.",
     ], 'coordinator');
     all(role(host, 'thinker'), [

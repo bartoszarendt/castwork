@@ -218,7 +218,10 @@ and that a new session picks up the update.
 The same holds for every change to roles, models, and skills: most hosts read
 them when a session starts, so count on them only in a new session. Claude Code
 reloads role files in an existing `.claude/agents/` for the next role it
-starts; this session's own instructions stay as they were. Never hand-edit a
+starts, and Pi's `pi-subagents` reads `.pi/agents/` at each native role
+launch; this session's own instructions stay as they were, its routes and its
+list of levels and models included, until a new session.
+Never hand-edit a
 generated file to change a role; `update` overwrites it. Do not infer your own
 model from
 `role_settings`: they describe the agent files, not the session you run in.

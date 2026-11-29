@@ -123,7 +123,10 @@ input. Other hosts keep their existing argument handling.
 
 `pi-subagents` discovers `.pi/agents/` by default (`agentScope: both`); project
 roles win name collisions, and with builtins disabled none remain to collide
-with. Restart Pi after installing or refreshing resources. The generated thinker,
+with. Restart Pi after installing or refreshing resources: `pi-subagents` reads a
+role file when it launches that role, so a rewritten model there takes effect at
+the next launch, but the running coordinator keeps the entry prompt it loaded,
+with its routes and level list. The generated thinker,
 worker and verifier opt into:
 
 ```yaml

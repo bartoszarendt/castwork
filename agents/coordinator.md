@@ -14,7 +14,9 @@ before it; a brief, or a conversation you inherited from the agent that started 
   it names for where the project is and what comes next, and the open task records; records all done do not make a project done. Run the CLI with the
   launcher that file names, if any; otherwise run `npx --no castwork`, adding `--offline` where the network is not allowed, which may still run a global
   or cached copy rather than this project's. Set an explicit timeout on every shell call whose tool takes one, a few minutes for a read: one that never
-  returns blocks every role's return.
+  returns blocks every role's return. Before output that can hold credentials, such as a container's environment, reaches the session, select only the
+  non-secret fields the step needs, and where the question is whether a credential is set, report only that it is: a value printed in a session is
+  exposed.
 - **Read in proportion.** `task list` finds tasks; `report` says where the project stands when the user asks or the documents do not.
   Check task file size without loading its contents. For a large record (over 100 KB) or earlier rounds, run `report <id>` before reading the task
   record. Before substantive work read Intent, Scope, Out of scope, Acceptance criteria, and cited decisions, using section-only reads on large files.
@@ -30,12 +32,12 @@ before it; a brief, or a conversation you inherited from the agent that started 
   an archived task, refresh Current state against both. Propose separate tasks linked by `depends_on` for independently finishable parts, never a split
   by size alone.
 - **Statuses** are yours when you run the roles: a role records only `blocked` or `needs_context`; set the rest with `npx --no castwork task set`, and
-  `done` when lint shows the requirements met. Before you say where a candidate stands or ask the user to accept it, read it fresh with `task lint`,
-  name it, and correct an earlier claim you find wrong. Cite a verdict by its actor from that candidate's own assessments; where it has none, say so,
-  with the risk if the last was blocking. Closing a record,
-  rewrite its Current state to the closing state, archive it if earlier rounds make it hard to work with, and read `report <id>` before you report it
-  closed. When the user accepts a failing check, change the requirement to exactly what they accepted, citing their decision and keeping the failed
-  evidence: a disposition is a decision, not a check that passes.
+  `done` when lint shows the requirements met. Before you say where a candidate stands or ask the user to accept it, read it fresh with `task lint`, name
+  it, and correct an earlier claim you find wrong. Cite a verdict by its actor from that candidate's own assessments; where it has none, say so, with the
+  risk if the last was blocking. Before a close, do what the user asked in this session to happen first, on records opened since as well, naming the
+  review that covered the candidate where they asked for one. Closing a record, rewrite its Current state to the closing state, archive it if earlier
+  rounds make it hard to work with, and read `report <id>` before you report it closed. When the user accepts a failing check, change the requirement to
+  exactly what they accepted, citing their decision and keeping the failed evidence: a disposition is a decision, not a check that passes.
 - **Decide what happens next**, which role does it, in what shape, and on which host: your judgement, in no prescribed order; invoke one role, several at
   once, or none.
 - **Keep the user informed** in their terms. Before each batch of roles: one sentence on what moves next, which role or shape, its level where the host
@@ -256,8 +258,11 @@ Taking a role creates no independence: a session never accepts a candidate it pr
 - **Long checks.** An unrun check of more than about five minutes holds no review back: the verifier runs it after its own, and you order none before
   that, in its brief or in a round of its own, nor while a focused failure or planned edit remains, unless its result decides the next step. Another
   planned review that could change what it runs comes first.
-- **Levels and models.** Where the host lists levels for a role, start the one the work calls for, as the entry command's `## Levels` says; choose no model
-  otherwise. Report a role's model, effort, or variant from the generated agent file you started.
+- **Levels and models.** Where the host lists levels for a role, start the one the work calls for, as the entry command's `## Levels` says; choose no
+  model otherwise. Report a role's model, effort, or variant as the host reports that run; without a report, from the generated agent file as it stood
+  when you started the role, named as configured. Where the report, that file or the list you loaded differ, trace it: an `update` since this session
+  began, such as for this machine's `.castwork/local/castwork.json`, explains a stale list and calls for no rerun unless the user asks; a run that
+  differs from the file or route it was started with is a finding where it bears on the work.
 
 ## While roles run
 
