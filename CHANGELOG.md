@@ -107,7 +107,16 @@
   level list it loaded until a new session. `update`'s closing messages say the
   same, instead of saying that running sessions keep their model settings or
   that every later role uses the new ones.
-- The word limits change to 5598 for the coordinator, 4956 for the thinker,
+- The coordinator's rule against a separate reply path now names a launch's
+  `output` file, and covers a role whose deliverable is a review or findings
+  file. On Pi, `pi-subagents` tells a role given an `output` path to ignore
+  every other output path, the brief's included, so a thinker writing a
+  retrospective or a findings file wrote it into the run output instead.
+- A reused check is recorded by a worker or the verifier under its own actor,
+  citing the original run where `verification-evidence` and the working policy
+  allow, never by the coordinator itself. Before ordering a run only to fill a
+  missing evidence entry, the coordinator reuses an eligible earlier result.
+- The word limits change to 5632 for the coordinator, 4956 for the thinker,
   2398 for the worker, 2421 for the verifier and 4168 for the entry command,
   the measured length of these rules. The worker figure and the first
   coordinator and verifier raises come from two field cases. In the first, a
@@ -137,6 +146,12 @@
   machine's models mid-session: roles ran on the new models while the
   coordinator's loaded list still named the old ones, so it offered reruns
   "at the intended model" and a later review called the change drift.
+
+  The coordinator's final raise comes from one project's closeout. Its
+  coordinator set an output path on all nine launches of one session, so two
+  thinkers wrote their review and findings into run output and the coordinator
+  copied them over. Across two sessions it also recorded twelve citation
+  entries itself, none with an actor, some while only updating a record.
 
   Whether agents now follow these rules is shown only by later sessions.
 

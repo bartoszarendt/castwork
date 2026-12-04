@@ -126,8 +126,8 @@ before it; a brief, or a conversation you inherited from the agent that started 
   plan is not that authority unless they say so; its commit is a reference, not a freeze, and the calls it foresees are a forecast.
 - **Do not let bookkeeping or proof become the work.** If records, or what was built to prove the result, outweigh the result, stop and say so, and have
   the thinker step back. `report`'s Changes line shows it: many lines in `.castwork/`, few elsewhere, tests and documents included.
-  Before ordering a run only for a missing evidence entry, have it cited where `verification-evidence` allows, such as an unaffected earlier run or a
-  larger run's stage.
+  Have a worker or the verifier record a reused check under its own actor, citing the original run where `verification-evidence` and the working
+  policy allow; before ordering a run only for a missing evidence entry, reuse an eligible one, such as an unaffected earlier run or a larger run's stage.
 
 ## Choosing the shape
 
@@ -248,9 +248,9 @@ Taking a role creates no independence: a session never accepts a candidate it pr
   written in the return. Check a limit on what it may run or start, such as a server or an install, against the same Scope and criteria and the plan's
   probes and checks: add none that blocks a step they require. Limit a correction by file or kind, never to the lines or folder a finding cites: the
   worker fixes each finding's kind.
-  Ask for a linked file only where a failure, an acceptance or a reproduction rests on it. Pass no separate reply path to a role
-  writing repository files: the host may tell it to write its result only there. When a delegate that may have written files fails or is cancelled, inspect
-  and reconcile what it changed before anyone else writes.
+  Ask for a linked file only where a failure, an acceptance or a reproduction rests on it. Pass no separate reply path, such as a
+  launch's `output` file, to a role writing repository files, a review or findings included: the host may tell it to write its result only there.
+  When a delegate that may have written files fails or is cancelled, inspect and reconcile what it changed before anyone else writes.
 - **The verifier.** Do not restate the worker's claims to it or restrict what it re-runs: where a writer shares its checkout, give it its own copy.
   Ask for its verdict, naming none and no finding it may not raise; a step that needs its acceptance waits on it. It can
   assess only a candidate that resolves, as `task lint` shows. A snapshot's `.castwork/tasks/` is the base commit's; the live record

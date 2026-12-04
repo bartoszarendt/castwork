@@ -475,7 +475,7 @@ for (const host of HOSTS) {
     all(coordinator, [
       "When the user accepts a failing check, change the requirement to exactly what they accepted, citing their decision and keeping the failed evidence: a disposition is a decision, not a check that passes.",
       "**Decide what happens next**, which role does it, in what shape, and on which host: your judgement, in no prescribed order; invoke one role, several at once, or none.",
-      '`report`\'s Changes line shows it: many lines in `.castwork/`, few elsewhere, tests and documents included. Before ordering a run only for a missing evidence entry, have it cited where `verification-evidence` allows, such as an unaffected earlier run or a larger run\'s stage. ## Choosing the shape Choose a shape before each batch; shapes combine, and none is a loop to repeat.',
+      '`report`\'s Changes line shows it: many lines in `.castwork/`, few elsewhere, tests and documents included. Have a worker or the verifier record a reused check under its own actor, citing the original run where `verification-evidence` and the working policy allow; before ordering a run only for a missing evidence entry, reuse an eligible one, such as an unaffected earlier run or a larger run\'s stage. ## Choosing the shape Choose a shape before each batch; shapes combine, and none is a loop to repeat.',
     ], 'coordinator');
     const shapes = coordinator.indexOf('## Choosing the shape');
     const delegating = coordinator.indexOf('## Delegating');
@@ -760,7 +760,7 @@ for (const host of HOSTS) {
       'Never ask for a verdict before the checks it rests on finish.',
       'the candidate, the task record, a findings file, run output in `.castwork/local/runs/<task>/`, scratch;',
       'Ask for a linked file only where a failure, an acceptance or a reproduction rests on it.',
-      "Pass no separate reply path to a role writing repository files: the host may tell it to write its result only there.",
+      "Pass no separate reply path, such as a launch's `output` file, to a role writing repository files, a review or findings included: the host may tell it to write its result only there.",
       "A process started outside the host's delegation, such as a detached check a returned role left running, a long check or another CLI, wakes no one: never end your turn waiting on one.",
       "Where its result is needed, start a collecting role whose limit covers its expected end, so its return wakes you, or stay in the turn checking its exit marker in short, timed waits; one ending without a marker or past its estimate, check and resolve or report.",
       "Where only the user can unblock the next step, say what is still running, when it should end and who collects it.",
@@ -1371,8 +1371,8 @@ for (const host of HOSTS) {
       'A declared check that a larger command ran unchanged as a stage counts where its output shows the stage finished.',
     ], 'verifier');
     all(role(host, 'coordinator'), [
-      "Pass no separate reply path to a role writing repository files: the host may tell it to write its result only there.",
-      'Before ordering a run only for a missing evidence entry, have it cited where `verification-evidence` allows,',
+      "Pass no separate reply path, such as a launch's `output` file, to a role writing repository files, a review or findings included: the host may tell it to write its result only there.",
+      'Have a worker or the verifier record a reused check under its own actor, citing the original run where `verification-evidence` and the working policy allow; before ordering a run only for a missing evidence entry, reuse an eligible one,',
     ], 'coordinator');
     assert.doesNotMatch(role(host, 'coordinator'), phrase('Name no reply file'), 'the reply destination is named as a path the launch takes');
     all(role(host, 'thinker'), [
