@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.9.20
+
+This patch updates how roles coordinate work, recover interrupted reviews
+and verify results. The task record format is unchanged. After upgrading,
+run `npx castwork update` and start a fresh session to load the new guidance.
 
 - Before waiting for a role or reporting it as running, the coordinator
   confirms the host accepted its launch. Progress updates lead with what

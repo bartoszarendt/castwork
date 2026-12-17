@@ -1,6 +1,6 @@
 {
   "layout_version": 4,
-  "version": "0.9.19",
+  "version": "0.9.20",
   "source_digest": "sha256:195b8334f7541293bff938e4cf38371642e95f923607799716241d04f0a5c078",
   "files": {
     ".codex/agents/thinker.toml": "sha256:4e76d269b8107e29f62e423f98b349520be88a9c8910c659c7dd06034aa4ba78",
