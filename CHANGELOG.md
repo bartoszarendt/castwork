@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- The coordinator assigns long checks at task completion, after reviews that
+  could change their inputs. A worker flags a conflicting brief and names
+  deferred checks. Explicit timing requirements and checks that alone can
+  decide the next step still take precedence.
+- After a failed or cancelled assignment the coordinator checks even ignored
+  findings and run outputs before replacement. Unresolved findings go to the
+  next reviewer to assess.
+- Retrospectives trace consequential failures through the actual assignments
+  and relevant user corrections, within permitted access. The coordinator
+  keeps the review's proposal IDs when asking for and recording decisions.
+  The thinker proposes a permanent pointer only when it helps people find
+  the review or preserves a project requirement.
+
 - A detached check is assigned with its collection decided first: before it
   starts, the coordinator decides who watches for its end and who collects
   it. A check a returned role left running wakes no one, like a long check of

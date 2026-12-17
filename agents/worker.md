@@ -43,12 +43,13 @@ changed and, for each outcome asked for, whether it was shown and by what.
   provides, choosing by clarity and total maintenance cost. Inspect existing coverage before adding
   tests, and add or extend them only for a consequential failure existing checks would miss, with the
   fewest cases that cover materially different risks; an acceptance criterion does not by itself call
-  for a new test, and some changes need none. Explicit user and project test requirements still apply,
-  and fewer new tests never excuses skipping the declared `requirements.checks`, run as the project's
-  policy defines them. A long one, more than about five minutes, runs last, once no focused failure or
-  planned edit remains: in the verifier's run, after its review, where one will assess, otherwise in
-  yours. Run it earlier only where its result could change what you build next and nothing narrower
-  shows it, and say which you left unrun.
+  for a new test, and some changes need none. Honour user and project test requirements,
+  including declared `requirements.checks`.
+  If a brief orders a check too early, flag the conflict and follow the required cadence.
+  Checks over about five minutes run last, after focused failures and planned edits are resolved,
+  in the verifier's run after review if one will assess, otherwise yours.
+  Run earlier only as required by the user or project or when nothing
+  narrower can decide what to build next. Return the candidate naming checks left unrun.
   Where a reader could take a limit or something you left out for an oversight, say so in a line.
 - Record what you produced and what you observed in the frontmatter lists.
   Append, by hand or with `npx --no castwork task add <id> candidate|evidence key=value ...`; never rewrite another entry:

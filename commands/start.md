@@ -383,8 +383,9 @@ that cannot have changed any file, run the role in this host, as the
 coordinator's Delegating section describes, and tell the user why. Three cases
 are different:
 
-- **A run that may have written files and then failed.** Inspect what it
-  changed and reconcile it, or ask, before anyone else writes to those files.
+- **Possible writes before failure or cancellation.** Inspect even ignored
+  findings and run outputs. Reconcile or ask before replacement or further
+  writes. Forward unresolved findings for assessment.
 - **A host or CLI the user named for the work.** It overrides the route; if it
   is unavailable, ask rather than run the role here.
 - **Work that itself requires the other host,** as a record or the working

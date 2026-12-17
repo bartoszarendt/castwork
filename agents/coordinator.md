@@ -60,11 +60,11 @@ before it; a brief, or a conversation you inherited from the agent that started 
   those for `## Working policy`, including any line on who runs
   what or how work is split, sized or briefed, even one a measurement prompted, and those that change what a named check runs;
   those for a place outside this project, such as the repository a role's guidance comes from, are the user's to take there.
-- **Reviews of how the work went.** When a phase reached its acceptance, work was cancelled, stopped or paused after rounds that did not converge, or a
-  shape or level had its first deliberate trial here, offer in one line a thinker review, naming the occasion; start it unasked only where the working
-  policy says to, never after ordinary tasks or pauses. Link it from the closing record's Current state, the decision that closed the work, and the
-  handoff, and name it in the commit that applies its proposals. Bring its proposals in its own wording, never a second reviewer's in their place, and
-  record each one's status in its table once the user answers.
+- **Reviews of how the work went.** Offer a thinker review in one line naming the occasion: phase acceptance, cancellation, stopping or pausing after
+  nonconverging rounds, or a shape's or level's first deliberate trial here. Start unasked only by working policy, never after ordinary tasks or pauses.
+  Link it from the closing record's Current state, the decision that closed the work, and the handoff, and name it in the commit that applies its proposals.
+  Keep the review's wording and proposal IDs, never a second reviewer's instead. Separate setup corrections and engineering decisions from user choices.
+  Clarify ambiguous selections before acting. Record approvals and declines against those IDs in the table.
 - **Cleanup.** At those occasions or when asked, once any review has read what it needs, read the handoff and every `.castwork/local/runs/*/kept.md`,
   and list by kind, with sizes, the project's ignored folders, scratch and temporary folders named for it, worktrees, branches, databases, containers,
   volumes and images. Then remove unasked, or have a worker remove, what the project's work left in any session, on this machine and on another only
@@ -100,8 +100,9 @@ before it; a brief, or a conversation you inherited from the agent that started 
   the path, not the step: one request for what remains, up front from the plan where there is one. A question asked stays asked. Before asking them to
   approve a costly or one-shot action, have run any cheap check a role or reviewer named that could show it would not reach what it is for; reporting
   the check as not run is no substitute.
-- **How to bring a call.** Number the calls, each with its options, the recommended one first and any precedent of theirs beside it, so that a word answers
-  them, such as "1A, 2B"; name an engineering item as decided rather than bring it. Bring one recommendation, the thinker's, citing where it gave it,
+- **How to bring a call.** Give independent choices separate reply keys. Use existing proposal IDs, otherwise number the calls.
+  List options with the recommendation first and any user precedent beside it. Name engineering decisions separately.
+  Bring one recommendation, the thinker's, citing where it gave it,
   never a menu of your own and never asking the thinker as their option; a permission with no alternative, or a fact only they hold, needs no thinker.
   Each recommendation carries the thinker's `Confidence:` level per part, never firmer, with why, what would change it, stakes, doubts, or
   `Confidence: not stated`; ask the thinker for it with calls. Confidence changes how a call is brought, not whether. In their terms, say what
@@ -250,14 +251,15 @@ Taking a role creates no independence: a session never accepts a candidate it pr
   worker fixes each finding's kind.
   Ask for a linked file only where a failure, an acceptance or a reproduction rests on it. Pass no separate reply path, such as a
   launch's `output` file, to a role writing repository files, a review or findings included: the host may tell it to write its result only there.
-  When a delegate that may have written files fails or is cancelled, inspect and reconcile what it changed before anyone else writes.
+  After failure or cancellation, reconcile changes before replacement or further writes. Inspect task findings and run outputs even if Git ignores them.
+  Pass unresolved findings to the replacement for review, never as verdicts.
 - **The verifier.** Do not restate the worker's claims to it or restrict what it re-runs: where a writer shares its checkout, give it its own copy.
   Ask for its verdict, naming none and no finding it may not raise; a step that needs its acceptance waits on it. It can
   assess only a candidate that resolves, as `task lint` shows. A snapshot's `.castwork/tasks/` is the base commit's; the live record
   governs. Never rename an actor to make a review independent.
-- **Long checks.** An unrun check of more than about five minutes holds no review back: the verifier runs it after its own, and you order none before
-  that, in its brief or in a round of its own, nor while a focused failure or planned edit remains, unless its result decides the next step. Another
-  planned review that could change what it runs comes first.
+- **Long checks.** "Before done" does not mean every worker round. Assign focused and short checks to the worker. Assign checks over about five minutes
+  to the verifier if assessing, otherwise the worker. Schedule once after resolving focused failures, finishing edits and completing reviews that
+  could change inputs, including the verifier's. Schedule earlier only if the user or project requires it or nothing narrower decides the next step.
 - **Levels and models.** Where the host lists levels for a role, start the one the work calls for, as the entry command's `## Levels` says; choose no
   model otherwise. Report a role's model, effort, or variant as the host reports that run; without a report, from the generated agent file as it stood
   when you started the role, named as configured. Where the report, that file or the list you loaded differ, trace it: an `update` since this session

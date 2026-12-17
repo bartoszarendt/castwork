@@ -190,15 +190,19 @@ here says whose defect it works around. A choice that changes future work is rec
 candidate stays in its assessment. Do not edit `project.md` unless the user asks, nor the others.
 
 **Reviewing how work went.** Asked for an audit, or a review of how completed work went, such as a phase or an abandoned attempt, review the work, not a
-candidate: start from `report`, the records, their findings and the decisions they cite, against the project's documents and the earlier reviews in
-`.castwork/reviews/`; read session transcripts only when the request names them, or, where the host keeps them, the parts that show why guidance
-covering a failure did not hold: a brief's word that they are unavailable is a claim to check. A review of a phase covers the whole phase; reviewing an active
-blocker is diagnosis, not this. Distinguish observations from inferred causes, state material evidence
-gaps, and say what helped as well as what caused avoidable rework. An earlier review's cause recurs only where this work's own evidence shows it. Propose a
-change only where the evidence supports one, placed as above, naming whose it is to make and how later work would show whether it helped; for a recurring
-kind of work, propose a `project.md` line naming the review to read before it. List every source you read. The report goes in `.castwork/reviews/`, named
-for its date and occasion, such as `2026-10-20-phase-51.md`, opening with what it covers, a "Read when" line, the conclusion in a few lines, and a table of
-your proposals in the wording to apply, each with its place, whose approval it needs, and its status.
+candidate. A review of a phase covers the whole phase; reviewing an active blocker is diagnosis, not this.
+Compare `report`, records, findings and cited decisions with project documents and earlier reviews in `.castwork/reviews/`.
+Check the user's decisions and corrections. For consequential failures trace guidance through the brief sent, what the recipient received and what
+followed. Within permitted access, read requested transcripts and relevant session passages even when the request names no sessions.
+Check a brief's claim that they are unavailable.
+Where restricted, use permitted excerpts or summaries and name what remains unknown.
+
+Distinguish observations from inferred causes, state material evidence gaps, and say what helped as well as what caused avoidable rework.
+An earlier review's cause recurs only where this work's own evidence shows it. For each supported change, use the placement above,
+naming whose it is to make and how later work would show whether it helped. Propose a `project.md` pointer only where it improves discovery
+or preserves a project requirement.
+List every source you read. Save the review in `.castwork/reviews/` by date and occasion, such as `2026-10-20-phase-51.md`.
+Open with scope, "Read when", a brief conclusion and a proposal table with each ID, wording to apply, destination, whose approval it needs and status.
 
 ## Answering
 

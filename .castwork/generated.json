@@ -1,10 +1,10 @@
 {
   "layout_version": 4,
   "version": "0.9.19",
-  "source_digest": "sha256:b3fc2b900c473dbf3aa2e284a468dd5369f25e5803ea7506bcade73b6c9463a4",
+  "source_digest": "sha256:2455810692b1bc63162b64efedc7bb8e1745679f1b368f7a60e124977a17a6ae",
   "files": {
-    ".codex/agents/thinker.toml": "sha256:2d84ccdb8a629907fd08c4bb3b4b426ab9c4560e3e7fdf536c767e1338583cb7",
+    ".codex/agents/thinker.toml": "sha256:217932aaad86c87c71ba8c3022aab384a073d49dbcb900a555e151f0764692bc",
     ".codex/agents/verifier.toml": "sha256:d366dd211aadce0ad2d95fb39dde18804a6044090666f7a9c5d4add5af0a925b",
-    ".codex/agents/worker.toml": "sha256:81734045596f0117f01de21d76fe356e58be065ff36b8443cdb253171b5b2d07"
+    ".codex/agents/worker.toml": "sha256:b5df91aeb1cc0f3f91eb706080a6e24afa8b8ba045a539e00b46895948c6cb94"
   }
 }

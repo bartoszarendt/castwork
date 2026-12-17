@@ -235,7 +235,7 @@ for (const host of HOSTS) {
       'Delegation is one level: a role you start starts no agents, except a run in another CLI its brief assigns.',
       'turns a request into work, plans it, breaks it down,',
       'One started by name has its role already; only where the host cannot start one by name, tell it to read its role file first.',
-      "When a delegate that may have written files fails or is cancelled, inspect and reconcile what it changed before anyone else writes.",
+      'After failure or cancellation, reconcile changes before replacement or further writes.',
       "**The verifier.** Do not restate the worker's claims to it or restrict what it re-runs: where a writer shares its checkout, give it its own copy.",
       'When the work comes from a document, name it and the part.',
       "Name a skill, with what it is for, when the working policy asks for one or says the role's model does not pick skills, or the assignment is what it describes, such as an investigation; otherwise the role chooses.",
@@ -377,7 +377,7 @@ for (const host of HOSTS) {
       'At the end or a stop, check each unapplied proposal for where a fact is kept against its source; a cause not established stays worded as unresolved.',
       'Apply those for `.castwork/local/setup.md`, `## Setup facts`, or a `## Checks` line for a check not yet named, yourself, updating the entry for the same requirement rather than adding another, and say what changed.',
       "Bring once, with place and wording, those for `## Working policy`, including any line on who runs what or how work is split, sized or briefed, even one a measurement prompted, and those that change what a named check runs; those for a place outside this project, such as the repository a role's guidance comes from, are the user's to take there.",
-      "**Reviews of how the work went.** When a phase reached its acceptance, work was cancelled, stopped or paused after rounds that did not converge, or a shape or level had its first deliberate trial here, offer in one line a thinker review, naming the occasion; start it unasked only where the working policy says to, never after ordinary tasks or pauses.",
+      "Offer a thinker review in one line naming the occasion: phase acceptance, cancellation, stopping or pausing after nonconverging rounds, or a shape's or level's first deliberate trial here.",
       "Dropping a planned review or check no requirement or working policy demands is your choice, told with its risk; a required one stays until the user changes it.",
       "**What a user's decision binds:** what they committed to, such as an outcome, a guarantee, a risk they accepted, or a scope, and every limit they approved or supplied, such as a cap, a coverage requirement or a stop on failure, cited where they set it; a method only where they chose it or a declared requirement or the working policy demands it.",
       "the thinker file says when such a method may change, and the thinker answers where that is unclear.",
@@ -390,7 +390,8 @@ for (const host of HOSTS) {
       "When the user's instructions exclude delegation, take the roles yourself whatever the task's size, and say how you read such an instruction before you start any agent.",
       'check the name resolves.',
       "and the checks the thinker's plan names for it.",
-      "When a delegate that may have written files fails or is cancelled, inspect and reconcile what it changed before anyone else writes.",
+      'Inspect task findings and run outputs even if Git ignores them.',
+      'Pass unresolved findings to the replacement for review, never as verdicts.',
       "**The verifier.** Do not restate the worker's claims to it or restrict what it re-runs: where a writer shares its checkout, give it its own copy.",
       "Signs of a stall: a blocking finding that questions the work rather than the candidate, such as a criterion read two ways, the first time it appears; repeated `needs_revision` on one criterion; a fix that brings a new defect of the same kind or next to it, even as findings shrink; a round returning neither work nor a named blocker; an intermittent failure several roles have seen, which a pass in isolation does not explain; a cause explained only by a category such as environmental, flaky, known, pre-existing, or busy; and work that moves while what it should reach does not, such as rounds spent around an acceptance check, or the phase's use of its result, that never runs.",
       'which a pass in isolation does not explain',
@@ -541,6 +542,7 @@ for (const host of HOSTS) {
       "with the CLI's own path or permission rules",
       'No other role writes to the same checkout during a routed write.',
       'Take a snapshot before it starts',
+      'Inspect even ignored findings and run outputs. Reconcile or ask before replacement or further writes. Forward unresolved findings for assessment.',
       'A snapshot stays in its clone.',
       'send the base commit and `git diff --binary --no-textconv <base> <sha>`',
       'identical content gives the identical `tree:` sha',
@@ -712,7 +714,7 @@ for (const host of HOSTS) {
       "**What a decision binds.** The user's decision binds that commitment and every limit they approved or supplied, such as a cap, a coverage requirement or a stop on failure, cited where they set it, and a method only where they chose it themselves or a declared requirement or the working policy demands it, not because they approved a decision naming it or chose an option the agents drafted: a term the agents wrote that the user never approved or supplied, such as a number of attempts, a one-shot dispatch, a sequence, a frozen design, or a rule escalating after failed attempts, is yours to change however a record words it.",
       'A method the agents chose, which no declared requirement or working policy demands, may change when the replacement keeps or tightens the commitment within existing authorization: that is yours to decide, and a change that weakens the commitment goes back to them.',
       'Asked for an audit, or a review of how completed work went, such as a phase or an abandoned attempt, review the work, not a candidate',
-      'The report goes in `.castwork/reviews/`, named for its date and occasion, such as `2026-10-20-phase-51.md`, opening with what it covers, a "Read when" line, the conclusion in a few lines, and a table of your proposals in the wording to apply, each with its place, whose approval it needs, and its status. ## Answering If what you find shows that the question you were given, or the step it serves, stands between the work and its outcome, such as a gate whose cost outweighs what it protects, or a proof run where the behaviour never runs, say so first, in a line, with the question you would ask instead: a finding, which widens nothing you may do.',
+      'Save the review in `.castwork/reviews/` by date and occasion, such as `2026-10-20-phase-51.md`.',
     ], 'thinker');
     assert.match(role(host, 'coordinator'), phrase("Their raw answers go in no record; a fact or decision you take from them is recorded with the source it rests on. They are not roles and need no actor."));
   });
@@ -723,7 +725,9 @@ for (const host of HOSTS) {
     all(role(host, 'thinker'), [
       'before, during, or after the work',
       'reviews how completed work went',
-      "read session transcripts only when the request names them, or, where the host keeps them, the parts that show why guidance covering a failure did not hold: a brief's word that they are unavailable is a claim to check.",
+      "Check the user's decisions and corrections. For consequential failures trace guidance through the brief sent, what the recipient received and what followed.",
+      "Within permitted access, read requested transcripts and relevant session passages even when the request names no sessions. Check a brief's claim that they are unavailable.",
+      'Where restricted, use permitted excerpts or summaries and name what remains unknown.',
       'Distinguish observations from inferred causes, state material evidence gaps, and say what helped as well as what caused avoidable rework.',
       'say what helped as well as what caused avoidable rework.',
       "An earlier review's cause recurs only where this work's own evidence shows it.",
@@ -733,14 +737,15 @@ for (const host of HOSTS) {
       'Before planning a phase, list `.castwork/reviews/` and read the reviews whose occasion or "Read when" fits; cite each that bears on this work in the plan',
       'A review of a phase covers the whole phase;',
       "naming whose it is to make and how later work would show whether it helped",
-      'propose a `project.md` line naming the review to read before it. List every source you read.',
-      'The report goes in `.castwork/reviews/`, named for its date and occasion, such as `2026-10-20-phase-51.md`, opening with what it covers, a "Read when" line, the conclusion in a few lines, and a table of your proposals in the wording to apply, each with its place, whose approval it needs, and its status. ## Answering If what you find shows that the question you were given, or the step it serves, stands between the work and its outcome, such as a gate whose cost outweighs what it protects, or a proof run where the behaviour never runs, say so first, in a line, with the question you would ask instead: a finding, which widens nothing you may do.',
+      'Propose a `project.md` pointer only where it improves discovery or preserves a project requirement. List every source you read.',
+      'Open with scope, "Read when", a brief conclusion and a proposal table with each ID, wording to apply, destination, whose approval it needs and status. ## Answering If what you find shows that the question you were given, or the step it serves, stands between the work and its outcome, such as a gate whose cost outweighs what it protects, or a proof run where the behaviour never runs, say so first, in a line, with the question you would ask instead: a finding, which widens nothing you may do.',
     ], 'thinker');
     all(role(host, 'coordinator'), [
       "Bring once, with place and wording, those for `## Working policy`, including any line on who runs what or how work is split, sized or briefed, even one a measurement prompted, and those that change what a named check runs; those for a place outside this project, such as the repository a role's guidance comes from, are the user's to take there.",
-      "**Reviews of how the work went.** When a phase reached its acceptance, work was cancelled, stopped or paused after rounds that did not converge, or a shape or level had its first deliberate trial here, offer in one line a thinker review, naming the occasion; start it unasked only where the working policy says to, never after ordinary tasks or pauses.",
+      'Start unasked only by working policy, never after ordinary tasks or pauses.',
       "Link it from the closing record's Current state, the decision that closed the work, and the handoff, and name it in the commit that applies its proposals.",
-      "Bring its proposals in its own wording, never a second reviewer's in their place, and record each one's status in its table once the user answers. - **Cleanup.**",
+      "Keep the review's wording and proposal IDs, never a second reviewer's instead. Separate setup corrections and engineering decisions from user choices.",
+      'Clarify ambiguous selections before acting. Record approvals and declines against those IDs in the table.',
       "**Produce nothing and assess nothing.** If you find yourself changing the result, running its declared checks, or writing an entry under another role's actor, you have changed roles without saying so, even where a setup fact or plan says to: correct it, and keep what you ran under your own actor, rerunning none just for another.",
     ], 'coordinator');
   });
@@ -921,7 +926,8 @@ for (const host of HOSTS) {
       "At the end or a stop: verified state, which usable outcome the work moved or that none did, what is done and who accepted it, what was not assessed, how the work departed from the request, what is blocked on what and why, what proceeds within existing authorization, and only the user's calls; keep what you or the thinker decided without them apart from what needs them, with where each is recorded: they may overrule the first afterwards, and only the second waits on them.",
       "**Record a decision where it will be found again:** one that outlives the task in a decision record (`npx --no castwork decision new`), cited by the records it governs; one that settles only this task's next step under its `## Blockers and decisions`.",
       "A question asked stays asked.",
-      "**How to bring a call.** Number the calls, each with its options, the recommended one first and any precedent of theirs beside it, so that a word answers them, such as \"1A, 2B\"; name an engineering item as decided rather than bring it.",
+      '**How to bring a call.** Give independent choices separate reply keys. Use existing proposal IDs, otherwise number the calls.',
+      'List options with the recommendation first and any user precedent beside it. Name engineering decisions separately.',
       "A route still needs the authorization its action needs.",
       "**Before you ask the user anything,** check, in order: is it one of their calls; does a record, a decision, the working policy or the thinker's plan already answer it; can an agent find it out or do it within the work's access and authorization; where it needs judgement, is the thinker's recommendation in hand; and what carries on meanwhile.",
       '**Before you ask the user anything,** check, in order: is it one of their calls',
@@ -1463,8 +1469,9 @@ for (const host of HOSTS) {
       "`verification-evidence` says. A long check a producer passed on this same candidate",
     ], 'verifier');
     all(role(host, 'worker'), [
-      "run as the project's policy defines them. A long one, more than about five minutes, runs last, once no focused failure or planned edit remains: in the verifier's run, after its review, where one will assess, otherwise in yours.",
-      'Run it earlier only where its result could change what you build next and nothing narrower shows it, and say which you left unrun.',
+      'If a brief orders a check too early, flag the conflict and follow the required cadence.',
+      "Checks over about five minutes run last, after focused failures and planned edits are resolved, in the verifier's run after review if one will assess, otherwise yours.",
+      'Run earlier only as required by the user or project or when nothing narrower can decide what to build next. Return the candidate naming checks left unrun.',
     ], 'worker');
     const thinker = role(host, 'thinker');
     all(thinker, [
@@ -1473,8 +1480,10 @@ for (const host of HOSTS) {
     ], 'thinker');
     assert.doesNotMatch(thinker, phrase('does not rest on them'), 'the verifier reading is no longer ordered after the gate');
     all(role(host, 'coordinator'), [
-      '**Long checks.** An unrun check of more than about five minutes holds no review back: the verifier runs it after its own, and you order none before that, in its brief or in a round of its own, nor while a focused failure or planned edit remains, unless its result decides the next step.',
-      'Another planned review that could change what it runs comes first.',
+      '"Before done" does not mean every worker round. Assign focused and short checks to the worker.',
+      'Assign checks over about five minutes to the verifier if assessing, otherwise the worker.',
+      "Schedule once after resolving focused failures, finishing edits and completing reviews that could change inputs, including the verifier's.",
+      'Schedule earlier only if the user or project requires it or nothing narrower decides the next step.',
     ], 'coordinator');
   });
 }
