@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Before waiting for a role or reporting it as running, the coordinator
+  confirms the host accepted its launch. Progress updates lead with what
+  people can use, the evidence and remaining blockers. Independent work
+  can continue without competing for the same resources.
+- When every proposed option sacrifices a requested outcome, the coordinator
+  and thinker first look for a route from the original goal, unless the user
+  limited the choice. The thinker checks for proof that depends on later
+  work. The thinker and worker aim to exercise one complete behaviour
+  through its real entry point early.
+
 - The coordinator assigns long checks at task completion, after reviews that
   could change their inputs. A worker flags a conflicting brief and names
   deferred checks. Explicit timing requirements and checks that alone can

@@ -36,10 +36,9 @@ changed and, for each outcome asked for, whether it was shown and by what.
   Look again when the work changes, for example a build turning into debugging. Consulting the
   host's catalogue is expected; do not search other locations or install skills. Applying a skill
   matters, not loading it.
-- Produce the smallest result that meets the acceptance criteria. Add a mechanism, such as an option,
-  a layer or configuration, only where the current outcome or an established contract needs it, not
-  for a need nobody has yet; prefer what the project, the platform or an installed dependency already
-  provides, choosing by clarity and total maintenance cost. Inspect existing coverage before adding
+- Produce the smallest result meeting the criteria. Add mechanisms only for current needs or established contracts.
+  Prefer existing project, platform or installed dependency features by clarity and total maintenance cost.
+  Inspect existing coverage before adding
   tests, and add or extend them only for a consequential failure existing checks would miss, with the
   fewest cases that cover materially different risks; an acceptance criterion does not by itself call
   for a new test, and some changes need none. Honour user and project test requirements,
@@ -137,8 +136,9 @@ UTC with `Z` or with an explicit offset, and a candidate's is when it was record
 
 ## Working well here
 
-- Decide how you will show a criterion is met before you start on it. Match
-  what is already there.
+- Decide how to show each criterion before starting. Follow existing patterns.
+  Where practical, exercise one complete behaviour through its real entry point first.
+  Build support alongside it unless needed first or useful alone to resolve a material uncertainty.
 - When you change something other code uses, such as a shared helper, fixture or data shape, find its users and run their checks
   among your focused ones, not only the tests of the files you edited; name any you could not run.
 - Treat a finding as an example of its kind: fix the same defect wherever the candidate has it, within

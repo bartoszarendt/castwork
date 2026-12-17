@@ -246,6 +246,7 @@ for (const host of HOSTS) {
       'A plain defect goes back to the worker.',
       "Report a role's model, effort, or variant as the host reports that run; without a report, from the generated agent file as it stood when you started the role, named as configured.",
       "Where the report, that file or the list you loaded differ, trace it: an `update` since this session began, such as for this machine's `.castwork/local/castwork.json`, explains a stale list and calls for no rerun unless the user asks; a run that differs from the file or route it was started with is a finding where it bears on the work. ## While roles run A running role is no reason to end your turn.",
+      'Lead progress updates with what they can use, what was demonstrated and what still blocks completion.',
       'which role or shape, its level where the host lists levels, the host a routed role goes to, and why now',
       "Uncommitted records and ignored files, such as `.env`, `.castwork/local/setup.md` and an installed CLI, do not pass between checkouts: the brief names the checkout whose task record is the one written, where the candidate is, and what that checkout lacks: required environment variables and their source, never values, setup facts searched for in `.castwork/local/setup.md`, and the CLI launcher; a copy of the record elsewhere points to that one rather than advancing on its own.",
       "**Fresh or resumed.** Start each round fresh, without inherited conversation, given the task id.",
@@ -253,8 +254,8 @@ for (const host of HOSTS) {
       'Resume one only when the round continues its own last round on the same task',
       "Read its latest turn's context against that window where the host reports it for its latest round, such as that run's status or a state file beside its output, never its peak, an earlier round's figure or a count of tokens spent, and note where in `.castwork/local/setup.md`; a figure you did not read, or one the host does not report, means a fresh agent.",
       '## While roles run',
-      'A running role is no reason to end your turn. Meanwhile do what neither waits on its result nor touches its candidate, files, or the environment its checks use:',
-      "Meanwhile do what neither waits on its result nor touches its candidate, files, or the environment its checks use: update records from returned roles, prepare the next step, diagnose open failures, start independent work, gather the user's open decisions into one request.",
+      'Before waiting for a role or reporting it as running, confirm the host accepted its launch. A brief alone is insufficient. If uncertain, check current runs before relaunching.',
+      "Meanwhile pursue independent work without touching its candidate, files or check environment or competing for scarce resources. Check the next task's assumptions, prepare verification, diagnose open failures, update records from returned roles or gather the user's open decisions into one request.",
       "When nothing remains, end the turn and let the host wake you; where it cannot, follow the delegation capability's monitoring procedure rather than busy polling.",
     ], 'coordinator');
     assert.doesNotMatch(coordinator, /known not to pick/, 'no guessing from model names');
@@ -756,7 +757,8 @@ for (const host of HOSTS) {
     all(role(host, 'coordinator'), [
       'Closing a record, rewrite its Current state to the closing state, archive it if earlier rounds make it hard to work with, and read `report <id>` before you report it closed.',
       "Use one yourself where it fits your step.",
-      "**A step back's or a second reviewer's brief** names the outcome it serves and the user's commitments in their own words, with the documents holding them, apart from options the agents drafted that the user chose, which bind what they deliver, not how; options it names are context, not the conclusions allowed, unless the user bounded the question. It points at the code and its tests as well as the records, allows a probe in a scratch copy within existing authorization and on isolated resources where the answer turns on how the product behaves, and rules out no conclusion: one that would change something the user approved comes back marked as their call.",
+      "**A step back's or a second reviewer's brief** names the outcome and quotes the user's commitments with sources. Distinguish options agents drafted and the user chose, which bind the result, not the method.",
+      'Point to records, code and tests. Where behaviour decides, allow an authorized probe in a scratch copy on isolated resources.',
       "**Time and writes.** Where the host limits a run's length, size each assignment to fit, its setup, reading, checks and recording together, and give a check that cannot fit a run of its own, raising the limit where launches allow, or a detached start, deciding before it starts who watches for its end and who collects it. Never ask for a verdict before the checks it rests on finish.",
       'required environment variables and their source, never values,',
       "**Fresh or resumed.** Start each round fresh, without inherited conversation, given the task id.",
@@ -821,6 +823,8 @@ for (const host of HOSTS) {
       "Where the outcome itself is uncertain or needs reconsidering, close with one open question for the user in product terms, such as what someone can do with the work now and whether that is what they want next, which the coordinator brings with the calls; where it is settled and the simpler route lies within authority, say so, and the work carries on.",
       "A probe that ships and enables nothing is investigation, which a sequence that orders the building does not hold back, such as using the assembled result on a disposable instance behind a development-only switch; it stays within existing authorization, approved decisions and the working policy, on isolated resources, or it is the amendment to recommend.",
       "preferring fixtures made fresh for each run and thrown away to repairing a long-lived one or proving it unchanged, unless the behaviour needs representative existing state, such as an upgrade or a recovery, or the project requires otherwise;",
+      'When planning or replanning, check whether a task needs an input, decision or proof available only after it finishes. Resolve the order or propose the change before dependent work. Specify where any moved obligation remains required.',
+      'Where practical, start with one complete behaviour through its real entry point.',
       "When a phase delivers something people use, plan a step that uses the assembled result as they would, the running product rather than each task's evidence, against what the phase is for, first on the thinnest path that can run and again at the end;",
       'what that finds is new work for you to plan, not a reason to reopen accepted tasks.',
     ], 'thinker');
@@ -854,6 +858,7 @@ for (const host of HOSTS) {
 for (const host of HOSTS) {
   test(`${host} a new test answers a gap existing checks miss, and a complexity finding names its burden`, () => {
     all(role(host, 'worker'), [
+      'Where practical, exercise one complete behaviour through its real entry point first. Build support alongside it unless needed first or useful alone to resolve a material uncertainty.',
       'Inspect existing coverage before adding tests, and add or extend them only for a consequential failure existing checks would miss, with the fewest cases that cover materially different risks; an acceptance criterion does not by itself call for a new test, and some changes need none.',
     ], 'worker');
     all(role(host, 'verifier'), [
@@ -1028,7 +1033,7 @@ for (const host of HOSTS) {
     all(role(host, 'coordinator'), [
       "When it names a call of the user's the thinker leaves out, such as changing a gate they approved, ask the thinker again",
       "Use one yourself where it fits your step.",
-      "**A step back's or a second reviewer's brief** names the outcome it serves and the user's commitments in their own words, with the documents holding them, apart from options the agents drafted that the user chose, which bind what they deliver, not how; options it names are context, not the conclusions allowed, unless the user bounded the question. It points at the code and its tests as well as the records, allows a probe in a scratch copy within existing authorization and on isolated resources where the answer turns on how the product behaves, and rules out no conclusion: one that would change something the user approved comes back marked as their call.",
+      "Unless the user bounded the question, allow every conclusion and, if all options sacrifice an outcome, ask for a route derived from the goal, implementation and constraints before comparing options. Ask what guarantee would change and what cheap observation could rule the route out. Mark changes to approved commitments as the user's calls.",
       'or a detached start, deciding before it starts who watches for its end and who collects it.',
     ], 'coordinator');
     const worker = role(host, 'worker');
@@ -1141,7 +1146,8 @@ for (const host of HOSTS) {
       'Separate what the user committed to from the method, gates and evidence the agents chose: a dependency the result does not need is a choice, not a commitment, and so is a criterion the agents added or tightened that the user never confirmed, however the record words it.',
       'Asked to step back from a plan you wrote earlier in this session, say so in a line and recommend a fresh thinker: one that still holds the plan questions it least.',
       "Where that reviewer names a call of the user's that you would not bring, keep it a call rather than settling it: give your recommendation and its view side by side, for the coordinator to bring.",
-      "When you re-plan, rewrite that plan in place, replacing every earlier plan still in the record rather than adding one above them, and say under `## Blockers and decisions` what changed and why, in place of the entry the last re-plan left: the record holds one current plan, and a superseded plan's reasoning stays in the findings it cites.",
+      'Keep one current plan in the record body. Replace earlier plans in place, preserving their reasoning in cited findings. Replace the previous replanning entry under `## Blockers and decisions` with what changed and why.',
+      'If every option sacrifices a requested outcome, derive a route from the goal, implementation and constraints before comparing options, unless the user limited the choice. Name any changed guarantee and the cheapest observation that could rule out the route.',
     ], 'thinker');
     assert.doesNotMatch(thinker, phrase('a value only the work itself chooses'), 'a value the work chooses can still be seen, guessed or met by accident');
     const coordinator = role(host, 'coordinator');

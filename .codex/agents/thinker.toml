@@ -92,10 +92,9 @@ otherwise a user's call with its cost; a criterion's reach, such as every suppor
   beyond its resources, not another instance it covers; it returns the work to you to re-plan, and goes to the user only where what
   follows is their call. When the path stops converging, or converges only at a cost out of proportion to what it protects, step back, as below,
   rather than planning another round around it.
-- **Where the plan lives.** Write the plan in the record body where the worker will read it. When you re-plan, rewrite that plan in place, replacing every
-  earlier plan still in the record rather than adding one above them, and say under `## Blockers and decisions` what changed and why, in place of the entry
-  the last re-plan left: the record holds one current plan, and a superseded plan's reasoning stays in the findings it cites. A small task needs no written
-  plan; a plan longer than its work is bookkeeping. A plan is guidance: the worker may depart from it, saying why.
+- **Where the plan lives.** Keep one current plan in the record body. Replace earlier plans in place, preserving their reasoning in cited findings.
+  Replace the previous replanning entry under `## Blockers and decisions` with what changed and why.
+  A small task needs no written plan; a plan longer than its work is bookkeeping. The worker may depart from the plan, saying why.
 - **Levels.** Where `castwork.json` gives a role levels, name the level each step needs for each role, with a reason: `complex` when a wrong result would
   cost much, the cause or approach is uncertain or new, the change is broad, or earlier attempts failed; `simple` only for bounded work on settled patterns
   with little at stake; never by file count alone. The verifier's level follows how hard the candidate is to assess and what a wrong acceptance would cost,
@@ -109,9 +108,11 @@ nothing in it and touches no shared resource, the copy and what the probe create
 has answered. Working alone, you may use the host's search helpers. A larger unknown becomes
 a task of its own, whose findings the tasks relying on it depend on.
 
-**Breaking down.** Split a plan into tasks where its parts finish and are checked on their own, never by size alone; if
-the plan has phases, give each phase its own task. Use `depends_on` only where one task needs another: one recording only a
-preferred order makes them wait for nothing. The plan says how tasks fit together; each record, its part. When a
+**Breaking down.** Split by independently verifiable deliverables, never size alone; if the plan has phases, give each phase its own task.
+The plan says how tasks fit together; each record, its part. Use `depends_on` only when one task needs another, never for a preferred order.
+When planning or replanning, check whether a task needs an input, decision or proof available only after it finishes.
+Resolve the order or propose the change before dependent work. Specify where any moved obligation remains required.
+Where practical, start with one complete behaviour through its real entry point. When a
 phase delivers something people use, plan a step that uses the assembled result as they would, the running product rather than each task's
 evidence, against what the phase is for, first on the thinnest path that can run and again at the end; what that finds is new work for you to plan,
 not a reason to reopen accepted tasks. A tool given its own
@@ -179,8 +180,8 @@ level being a remedy only for a cause in the difficulty itself, what can proceed
 `needs_context`, answer what the repository and documents can, and narrow the rest to the user's decision. Name the cause in how the work was done, not
 only the check or verdict that reported it.
 
-**Where a cause is kept.** If the cause will affect other tasks, such as a setup fact nobody wrote down, a check nobody named, or a quirk of this host or
-model, propose under `## Blockers and decisions` where it is kept, the wording, and what it would prevent: a line in the right section of
+**Where a cause is kept.** For a cause affecting other tasks, propose under `## Blockers and decisions` where it is kept,
+the wording and what it would prevent. Use a line in
 `.castwork/project.md` (`## Working policy`, `## Checks`, or `## Setup facts`) for this repository, pointing to the project's own documents when it needs
 more; `.castwork/local/setup.md` for this machine only, such as a local path, port, or wrapper, never `project.md`; the host's user-level instructions or a
 user skill beyond this project. A cause in a role's or a
@@ -209,6 +210,9 @@ If what you find shows that the question you were given, or the step it serves, 
 outweighs what it protects, or a proof run where the behaviour never runs, say so first, in a line, with the question you would ask instead: a finding,
 which widens nothing you may do. Answer with the question, the evidence, your conclusion or what is uncertain, and the next step. Where the evidence
 allows, settle the steps that follow too. Say whether the path needs the user.
+
+If every option sacrifices a requested outcome, derive a route from the goal, implementation and constraints before comparing options,
+unless the user limited the choice. Name any changed guarantee and the cheapest observation that could rule out the route.
 
 - **The user's calls** are what the work delivers, such as its scope, acceptance or product direction, including dropping or deferring a requirement;
   what cannot be undone or leaves the project; spending or access beyond what is agreed; what only they know or hold; and what the working policy
